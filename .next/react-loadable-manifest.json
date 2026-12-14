@@ -1,0 +1,22 @@
+{
+  "components\\LazyScenes.tsx -> ./three/HeroScene": {
+    "id": "components\\LazyScenes.tsx -> ./three/HeroScene",
+    "files": [
+      "static/chunks/_app-pages-browser_components_three_HeroScene_tsx.js"
+    ]
+  },
+  "components\\LazyScenes.tsx -> ./three/SkillsScene": {
+    "id": "components\\LazyScenes.tsx -> ./three/SkillsScene",
+    "files": [
+      "static/chunks/_app-pages-browser_components_three_SkillsScene_tsx.js"
+    ]
+  },
+  "node_modules\\@react-three\\drei\\core\\VideoTexture.js -> hls.js": {
+    "id": "node_modules\\@react-three\\drei\\core\\VideoTexture.js -> hls.js",
+    "files": []
+  },
+  "node_modules\\@react-three\\drei\\web\\FaceLandmarker.js -> @mediapipe/tasks-vision": {
+    "id": "node_modules\\@react-three\\drei\\web\\FaceLandmarker.js -> @mediapipe/tasks-vision",
+    "files": []
+  }
+}
